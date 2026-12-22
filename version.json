@@ -1,4 +1,6 @@
 {
-  "version": "1.4",
-  "download_url": "https://github.com/Carlitos999yt/TheQueenTunnel/releases/download/v1.4/TheQueenTunnel.exe"
+  "version": "1.5.0",
+  "download_url": "https://github.com/Carlitos999yt/TheQueenTunnel/releases/download/v1.5.0/TheQueenTunnel.exe",
+  "zip_url": "https://github.com/Carlitos999yt/TheQueenTunnel/releases/download/v1.5.0/TheQueenTunnel_UNICO_EXE.zip",
+  "notes": "The Queen Tunnel v1.5.0: Escudo anti-consola y anti-comandos de 4 capas para invitados, sincronización automática de túneles UDP y mejoras de rendimiento."
 }
