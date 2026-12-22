@@ -1,6 +1,6 @@
 {
-  "version": "1.5.0",
-  "download_url": "https://github.com/Carlitos999yt/TheQueenTunnel/releases/download/v1.5.0/TheQueenTunnel.exe",
-  "zip_url": "https://github.com/Carlitos999yt/TheQueenTunnel/releases/download/v1.5.0/TheQueenTunnel_UNICO_EXE.zip",
-  "notes": "The Queen Tunnel v1.5.0: Escudo anti-consola y anti-comandos de 4 capas para invitados, sincronización automática de túneles UDP y mejoras de rendimiento."
+  "version": "1.5.1",
+  "download_url": "https://github.com/Carlitos999yt/TheQueenTunnel/releases/download/v1.5.1/TheQueenTunnel.exe",
+  "zip_url": "https://github.com/Carlitos999yt/TheQueenTunnel/releases/download/v1.5.1/TheQueenTunnel_UNICO_EXE.zip",
+  "notes": "Hotfix v1.5.1: lectura en vivo de la IP/puerto real de PortWarp Desktop (sin caché vieja), sondeo cada 3s y fix de texto {0}/{1}."
 }
